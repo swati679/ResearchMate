@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/
+data/uploaded_papers/*
+data/vector_store/*
+!data/uploaded_papers/.gitkeep
+!data/vector_store/.gitkeep
